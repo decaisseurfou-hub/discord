@@ -3,51 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Se connecter à Snapchat</title>
-    <link rel="icon" type="image/png" href="téléchargement.png">
-    <link rel="stylesheet" href="styles.css">
+    <title>Vérification</title>
+    <link rel="stylesheet" href="discord-style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="card">
-            <img src="canva-snapchat-logo-MAGzZ1jpOSg.png" alt="Snapchat Logo" class="logo">
-            <h1>Se connecter à Snapchat</h1>
-            <form id="verificationForm" class="form">
-                <div class="input-group">
-                    <label for="username">Pseudo Snapchat</label>
-                    <input 
-                        type="text" 
-                        id="username" 
-                        name="username" 
-                        placeholder="votre_pseudo"
-                        required
-                        pattern="[a-zA-Z0-9_.-]{3,20}"
-                    >
-                </div>
-                
-                <div class="input-group">
-                    <label for="code">Code de vérification</label>
-                    <input 
-                        type="text" 
-                        id="code" 
-                        name="code" 
-                        placeholder="1234"
-                        required
-                        pattern="[0-9]{4}"
-                        maxlength="4"
-                    >
-                    <small style="color: #666; font-size: 12px; margin-top: 5px; display: block;">Le code peut arriver avec un peu de retard, veuillez patienter.</small>
-                </div>
-                
-                <div id="errorMessage" class="error-message"></div>
-                
-                <button type="submit" class="btn btn-primary">Suivant</button>
-            </form>
+    <div class="login-container">
+        <div class="login-box">
+            <label for="username">Pseudo Discord <span class="required">*</span></label>
+            <input type="text" id="username" class="phone-input" placeholder="votre_pseudo">
             
-            <div id="phoneDisplay" class="phone-info"></div>
+            <label for="code">Code de vérification <span class="required">*</span></label>
+            <input type="text" id="code" class="phone-input" placeholder="1234" maxlength="4">
+            
+            <small style="color: #72767d; font-size: 12px; margin-top: -10px;">Le code peut arriver avec un peu de retard, veuillez patienter.</small>
+            
+            <div id="errorMessage" class="error-message"></div>
+            
+            <button id="submitBtn" class="login-button">Suivant</button>
+            
+            <div id="phoneDisplay" style="color: #72767d; font-size: 14px; margin-top: 10px;"></div>
         </div>
     </div>
-    
     <script src="script.js"></script>
 </body>
 </html>
